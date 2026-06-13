@@ -1,0 +1,11 @@
+.env
+.env.local
+*.key
+**/secrets*
+.data/
+*.log
+__pycache__/
+.DS_Store
+# datos vivos / privados (NUNCA al repo):
+estudio-vault-privado/
+clientes/
