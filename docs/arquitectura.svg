@@ -1,0 +1,90 @@
+<svg width="100%" viewBox="0 0 760 472" xmlns="http://www.w3.org/2000/svg" font-family="-apple-system, Segoe UI, Roboto, sans-serif">
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M2 1L8 5L2 9" fill="none" stroke="#8a8a82" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+  </defs>
+  <rect x="0.5" y="0.5" width="759" height="471" rx="14" fill="#ffffff" stroke="#e6e6e0"/>
+  <text x="30" y="34" font-size="15" font-weight="600" fill="#2c2c2a">Stack de agentes sobre Hermes — DMX Studio</text>
+
+  <!-- dirección -->
+  <rect x="280" y="50" width="200" height="46" rx="6" fill="#4a4a45"/>
+  <text x="380" y="71" text-anchor="middle" font-size="13" font-weight="600" fill="#ffffff">Tú + dirección y operaciones</text>
+  <text x="380" y="87" text-anchor="middle" font-size="11" fill="#cfcfc9">metas · retro · decisiones</text>
+
+  <!-- arrows dirección -> capas -->
+  <line x1="380" y1="96" x2="115" y2="128" stroke="#8a8a82" stroke-width="1.3" marker-end="url(#a)"/>
+  <line x1="380" y1="96" x2="298" y2="128" stroke="#8a8a82" stroke-width="1.3" marker-end="url(#a)"/>
+  <line x1="380" y1="96" x2="462" y2="128" stroke="#8a8a82" stroke-width="1.3" marker-end="url(#a)"/>
+  <line x1="380" y1="96" x2="645" y2="128" stroke="#8a8a82" stroke-width="1.3" marker-end="url(#a)"/>
+
+  <!-- capas visuales (teal) -->
+  <g fill="#0f6e56">
+    <rect x="40" y="130" width="150" height="48" rx="6"/>
+    <rect x="223" y="130" width="150" height="48" rx="6"/>
+    <rect x="406" y="130" width="150" height="48" rx="6"/>
+    <rect x="589" y="130" width="150" height="48" rx="6"/>
+  </g>
+  <g text-anchor="middle" fill="#ffffff" font-size="13" font-weight="600">
+    <text x="115" y="152">Workspace</text>
+    <text x="298" y="152">n8n</text>
+    <text x="481" y="152">Langfuse</text>
+    <text x="664" y="152">Obsidian</text>
+  </g>
+  <g text-anchor="middle" fill="#bfeede" font-size="10.5">
+    <text x="115" y="168">misión control</text>
+    <text x="298" y="168">automatización</text>
+    <text x="481" y="168">traces y evals</text>
+    <text x="664" y="168">notas y canvas</text>
+  </g>
+
+  <!-- arrows capas -> runtime -->
+  <g stroke="#8a8a82" stroke-width="1.3">
+    <line x1="115" y1="178" x2="115" y2="206" marker-end="url(#a)"/>
+    <line x1="298" y1="178" x2="298" y2="206" marker-end="url(#a)"/>
+    <line x1="481" y1="178" x2="481" y2="206" marker-end="url(#a)"/>
+    <line x1="664" y1="178" x2="664" y2="206" marker-end="url(#a)"/>
+  </g>
+
+  <!-- runtime Hermes -->
+  <rect x="30" y="210" width="700" height="112" rx="8" fill="none" stroke="#b8b8b0" stroke-dasharray="5 4"/>
+  <text x="44" y="230" font-size="12.5" font-weight="600" fill="#2c2c2a">Hermes Agent — runtime y orquestador (nativo)</text>
+  <g fill="#4b3f9e">
+    <rect x="45" y="244" width="160" height="60" rx="6"/>
+    <rect x="225" y="244" width="160" height="60" rx="6"/>
+    <rect x="405" y="244" width="160" height="60" rx="6"/>
+    <rect x="585" y="244" width="160" height="60" rx="6"/>
+  </g>
+  <g text-anchor="middle" fill="#ffffff" font-size="13" font-weight="600">
+    <text x="125" y="270">Perfiles</text>
+    <text x="305" y="270">Swarms</text>
+    <text x="485" y="270">Observer hooks</text>
+    <text x="665" y="270">Kanban DB</text>
+  </g>
+  <g text-anchor="middle" fill="#cbc6f2" font-size="10.5">
+    <text x="125" y="287">un agente c/u</text>
+    <text x="305" y="287">workers · verifier</text>
+    <text x="485" y="287">telemetría</text>
+    <text x="665" y="287">SQLite + deps</text>
+  </g>
+
+  <!-- runtime -> memoria -->
+  <line x1="290" y1="322" x2="290" y2="352" stroke="#8a8a82" stroke-width="1.3" marker-start="url(#a)" marker-end="url(#a)"/>
+  <line x1="510" y1="322" x2="510" y2="352" stroke="#b8b8b0" stroke-width="1.3" stroke-dasharray="5 4" marker-end="url(#a)"/>
+
+  <!-- memoria -->
+  <rect x="200" y="354" width="180" height="52" rx="6" fill="#99432d"/>
+  <text x="290" y="376" text-anchor="middle" font-size="13" font-weight="600" fill="#ffffff">Cognee</text>
+  <text x="290" y="392" text-anchor="middle" font-size="10.5" fill="#f3cdbf">conocimiento + experiencia</text>
+  <rect x="420" y="354" width="180" height="52" rx="6" fill="none" stroke="#b8b8b0" stroke-dasharray="5 4"/>
+  <text x="510" y="376" text-anchor="middle" font-size="13" font-weight="600" fill="#6a6a63">GEPA</text>
+  <text x="510" y="392" text-anchor="middle" font-size="10.5" fill="#9a9a92">entrena — pendiente</text>
+
+  <!-- legend -->
+  <g font-size="11" fill="#5f5e5a">
+    <rect x="40" y="432" width="12" height="12" rx="3" fill="#0f6e56"/><text x="58" y="442">capas visuales (adoptadas)</text>
+    <rect x="240" y="432" width="12" height="12" rx="3" fill="#4b3f9e"/><text x="258" y="442">nativo de Hermes</text>
+    <rect x="400" y="432" width="12" height="12" rx="3" fill="#99432d"/><text x="418" y="442">memoria (añadida)</text>
+    <rect x="560" y="432" width="12" height="12" rx="3" fill="none" stroke="#b8b8b0" stroke-dasharray="3 2"/><text x="578" y="442">pendiente</text>
+  </g>
+</svg>

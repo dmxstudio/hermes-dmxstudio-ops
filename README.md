@@ -4,6 +4,8 @@
 
 No es otra plataforma multi-agente que promete 100+ agentes y un router mágico. Es el registro de cómo un estudio real montó agentes-colaboradores: qué adoptamos, qué construimos, **qué nos explotó** y cómo quedó. Adóptala o rétala.
 
+![Arquitectura del stack de agentes sobre Hermes](docs/arquitectura.svg)
+
 ## Idea en una frase
 
 Hermes es el runtime (perfiles, kanban, swarms). Nosotros le añadimos **solo lo que le falta** para que los agentes sean colaboradores que crecen: memoria de conocimiento (la "carrera"), memoria de experiencia (los "años de oficio") y un planificador de metas con barandas. Todo lo visual se apoya en herramientas que ya existen.

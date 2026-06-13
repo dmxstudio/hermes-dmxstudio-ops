@@ -2,7 +2,9 @@
 
 El mapa de qué hace cada pieza, y —lo importante— **qué es nativo de Hermes vs qué añadimos nosotros**. La disciplina (principio 3) es añadir solo lo que falta.
 
-## Vista de capas
+![Arquitectura del stack](arquitectura.svg)
+
+## Vista de capas (versión texto)
 
 ```
                  Tú + dirección y operaciones
